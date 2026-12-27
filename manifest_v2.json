@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.4",
+      "versionCode" : 65540
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.4",
+      "versionCode" : 65540
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.5",
+      "versionCode" : 65541
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.5",
+      "versionCode" : 65541
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "一条粉紫缎带绕过冰蓝弯月，月湾里亮起一颗十字星。珍珠白的时间数字与夜空之间，点缀着两颗小星星。\n\n上方显示时间，下一行显示月份和日期。亮屏时，缎带绕着弯月轻轻飘动，星光交替闪烁，每三秒循环一次。息屏保留时间、弯月和星芒。",
+    "icon" : "media/icon.png",
+    "id" : "979864881429",
+    "name" : "星月缎带",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
